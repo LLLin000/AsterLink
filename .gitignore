@@ -1,0 +1,7 @@
+*.test
+*.out
+*.sock
+companion.json
+coverage.txt
+.DS_Store
+Thumbs.db
